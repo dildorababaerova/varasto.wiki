@@ -5,7 +5,7 @@
 
 (kuva)
 
-* Tilaa tuote
+*Tilaa tuote
 -Tässä näkymässä työntekijä voi tilata nimikkeitä.
 
 *Varaston tilaukset

@@ -1,1 +1,0 @@
-# Ohjelmassa käytetyt kirjastot

@@ -26,3 +26,7 @@
 -Tässä näkymässä voi seurata menneitä ja tilauksessa olevia omia tilauksia ja nähdä tilattujen tilausten tilan. Tämä tila näkyy tuotannon työntekijöille.
 
 ## Käyttöohje varaston työntekijälle
+*Tähän tulee käyttöohje varastotyöntekijälle
+
+## Käyttöohje tuotannon työntekijälle
+*Tähän tulee käyttöohje tuotannon työntekijälle

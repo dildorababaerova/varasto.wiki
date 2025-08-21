@@ -3,7 +3,8 @@
 ## Käyttöohjeet Admin-käyttäjälle
 *Kirjatumalla sisään näet seuraavan näkymän: 
 
-(kuva)
+<img width="1757" height="817" alt="Näyttökuva varasto" src="https://github.com/user-attachments/assets/b276a672-962d-4124-8bf4-dd0b31373dfd" />
+
 
 *Tilaa tuote
 -Tässä näkymässä työntekijä voi tilata nimikkeitä.

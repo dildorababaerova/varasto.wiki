@@ -23,6 +23,3 @@
 
 ## Käyttöohje varaston työntekijälle
 *Varaston tilaukset näkymässä näkyy kaikki tulleet tilaukset, jotka voi jaotella odottavat-käsitellyt-toimitut tiloittain.
-
-## Käyttöohje tuotannon työntekijälle
-*Tähän tulee käyttöohje tuotannon työntekijälle
